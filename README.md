@@ -1,1 +1,0 @@
-# OQG_education_proj
